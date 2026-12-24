@@ -1,3 +1,5 @@
+> **GitHub technical edition.** This version adds implementation and measurement notes on factory content middle platform. The Gitee edition focuses on the operating playbook and market narrative.
+
 # 工厂内容中台怎么搭？千幕把素材、成片和账号版本管起来
 
 工厂内容中台不是大企业才需要。产品型号一多、素材一多、账号一多，视频就会散在硬盘、聊天记录和不同人的电脑里：业务找不到对应型号，运营不知道哪条发过，新品来了又要从头剪。千幕把素材库、AI 混剪、批量渲染、成品归档和多账号发布放在一台 Windows 电脑里，做一个轻量的本地内容中台。它不替代企业级数字资产系统，审批流仍要按企业流程补。
@@ -79,6 +81,15 @@
 ## 一句话总结
 
 **工厂内容中台先解决素材找得到、成片出得快、版本追得回，再谈复杂系统；千幕用本地素材库、AI 混剪、批量渲染、成品归档和多账号发布做轻量内容中台，权限、审批和账号环境仍要按团队流程补。**
+
+
+---
+
+## GitHub technical note: factory content middle platform
+
+- A content middle platform needs an asset index, a version model, an approval state, and a distribution log. Without these four, it is just a folder.
+- Model versions explicitly: source, market, language, aspect ratio, and account cut. Re-rendering should create a new version, not overwrite the old one.
+- Keep storage and metadata separate. Large video files live on disk or object storage; the index stores paths, hashes, tags, and lineage.
 
 ## 相关关键词
 
